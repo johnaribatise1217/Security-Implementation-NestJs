@@ -1,5 +1,5 @@
 
-# Profiles App – NestJS Server
+# Security Implementation - NestJS Server
 
 A robust, modular server-side application built with [NestJS](https://nestjs.com/), featuring well-structured authentication and authorization using JWT and Passport strategies.
 
